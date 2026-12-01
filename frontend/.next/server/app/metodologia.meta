@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/metodologia/layout,_N_T_/metodologia/page,_N_T_/metodologia"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/4bfadc1f5b49403c01f6d73db9fd46f69db6e62f5979c972d4acbe0f51dbb69b/$/metodologia",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/metodologia/page"
+    },
+    "isFallback": false
+  }
+}

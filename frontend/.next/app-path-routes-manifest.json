@@ -1,0 +1,9 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/[...path]/route": "/api/[...path]",
+  "/comparar/page": "/comparar",
+  "/metodologia/page": "/metodologia",
+  "/unidades/page": "/unidades",
+  "/page": "/",
+  "/docentes/[siape]/page": "/docentes/[siape]"
+}

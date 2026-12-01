@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/comparar/layout,_N_T_/comparar/page,_N_T_/comparar"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/dbe31da625c6fe286b6f5f0b8af40d556ee6f1ab78f80ab3776bc65225776863/$/comparar",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/comparar/page"
+    },
+    "isFallback": false
+  }
+}
